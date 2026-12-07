@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F4F7F5">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="AFYA BORA"
+            android:textSize="28sp"
+            android:textStyle="bold"
+            android:textColor="#245442"
+            android:gravity="center"
+            android:paddingTop="30dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="HEALTH CENTRE"
+            android:textSize="16sp"
+            android:gravity="center"
+            android:textColor="#555555"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Patient Management System"
+            android:textSize="15sp"
+            android:gravity="center"
+            android:padding="20dp"
+            android:textColor="#555555"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Dashboard"
+            android:textSize="25sp"
+            android:textStyle="bold"
+            android:textColor="#245442"
+            android:paddingTop="20dp"
+            android:paddingBottom="15dp"/>
+
+        <Button
+            android:id="@+id/btnRegister"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Register New Patient"
+            android:padding="12dp"/>
+
+        <Button
+            android:id="@+id/btnViewPatients"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="View All Patients"
+            android:padding="12dp"/>
+
+        <Button
+            android:id="@+id/btnSearchPatient"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Search Patient"
+            android:padding="12dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Afya Bora Health Centre"
+            android:gravity="center"
+            android:textColor="#777777"
+            android:padding="25dp"/>
+
+    </LinearLayout>
+</ScrollView>
